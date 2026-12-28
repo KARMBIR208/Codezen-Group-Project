@@ -1,5 +1,5 @@
-# Shastra Hackathon Mangement System 
-# 🚀 Hackathon Management & Break Monitoring System
+## Shastra Hackathon Mangement System 
+
 
 A secure, responsive, and real-time web application designed to manage hackathon teams, monitor their break durations, and automatically disqualify teams that exceed the permitted break time.
 
