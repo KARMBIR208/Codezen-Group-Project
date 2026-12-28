@@ -1,1 +1,1 @@
-# Codezen-Group-Project
+# Shastra Hackathon Mangement System 
