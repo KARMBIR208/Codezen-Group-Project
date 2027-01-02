@@ -50,23 +50,7 @@ The administrator has complete control over the hackathon management system.
 - Manually correct records with audit logging.
 - Manage system information.
 
-### 2. Tester Portal
-
-The tester is responsible for checking the functionality and reliability of the application.
-
-**Features:**
-- Secure tester login.
-- Access testing-related dashboard.
-- Test team registration functionality.
-- Verify break calculations and countdown accuracy.
-- Test team status updates.
-- Verify automatic disqualification.
-- Check role-based access restrictions.
-- Test API responses and application workflows.
-
-Testers cannot perform administrator-only operations unless explicitly authorized.
-
-### 3. Judge Portal
+### 2. Judge Portal
 
 The judge portal provides judges with a dedicated interface for accessing hackathon team information and evaluating projects.
 
@@ -80,7 +64,7 @@ The judge portal provides judges with a dedicated interface for accessing hackat
 - View submitted evaluations.
 - Access only authorized information.
 
-### 4. Team Leader Portal
+### 3. Team Leader Portal
 
 The team leader portal provides students with access to their team's break information.
 
@@ -169,13 +153,13 @@ The team leader portal provides students with access to their team's break infor
 The application follows a client-server architecture.
 
 ```text
-             USERS
+              USERS
                |
-    -------------------------
-    |       |       |       |
-   Admin  Tester  Judge  Team Leader
-    |       |       |       |
-    -------------------------
+    ------------------------
+    |          |          |    
+   Admin     Judge  Team Leader
+    |          |          |
+    ------------------------
                |
         React Frontend
                |
@@ -307,9 +291,7 @@ The application supports separate login credentials for different roles.
 Credentials must be configured securely and stored in the database as password hashes.
 
 | Role | Username | Password |
-|---|---|---|
 | Admin | `admin` | Configure securely |
-| Tester | `tester` | Configure securely |
 | Judge | Created by Admin | Assigned password |
 | Team Leader | Registered account | Assigned password |
 
@@ -329,14 +311,13 @@ The following test cases must be verified:
 6. Admin successfully starts a team break.
 7. All team members share the same break session.
 8. Remaining time is calculated correctly.
-9. Teams are sorted by remaining break time.
-10. Closing the browser does not stop the timer.
-11. Reaching 120 minutes triggers disqualification.
-12. Refreshing the page does not reset the timer.
-13. Disqualified teams cannot restart breaks.
-14. One team cannot access another team's private details.
-15. Simultaneous requests cannot create duplicate active breaks.
-16. Judges can submit project evaluations.
+9. Closing the browser does not stop the timer.
+10. Reaching 120 minutes triggers disqualification.
+11. Refreshing the page does not reset the timer.
+12. Disqualified teams cannot restart breaks.
+13. One team cannot access another team's private details.
+14. Simultaneous requests cannot create duplicate active breaks.
+15. Judges can submit project evaluations.
 
 ---
 
